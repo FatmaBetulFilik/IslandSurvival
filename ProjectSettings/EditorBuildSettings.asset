@@ -11,6 +11,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/Main/Island_Main.unity
     guid: 8379d65d3fe50d6499c898f959ed4cfd
+  - enabled: 1
+    path: Assets/_Project/Scenes/Test/fatma-IslandTest.unity
+    guid: 5d8a9d2cdfb4fee4f883523279115dbd
+  - enabled: 1
+    path: Assets/_Project/Scenes/Test/vedude-GatheringTest.unity
+    guid: 319212b96876a4c4cb475384099cf8b4
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

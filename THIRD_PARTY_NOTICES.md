@@ -16,7 +16,8 @@ Bu projede kullanılan üçüncü parti asset paketlerinin listesi.
 
 | # | Paket adı | Sürüm | Kaynak (link) | Lisans | Zorunlu mu? | Kullanıldığı yer |
 |---|-----------|-------|---------------|--------|-------------|------------------|
-| 1 | _örnek: Paket Adı_ | _1.0.0_ | _https://..._ | _Standard Asset Store EULA_ | _Evet / Hayır_ | _Player, Terrain, ..._ |
+| 1 | Free Low Poly Nature Forest (Pure Poly) | 3.0 | [Asset Store](https://assetstore.unity.com/packages/slug/205742) | Standard Asset Store EULA | Evet | World, Building, test sahneleri |
+| 2 | Stylized Player Character Free (Stylized Core By Z) | 1.0 | [Asset Store](https://assetstore.unity.com/packages/3d/characters/humanoids/stylized-player-character-free-371506) | Standard Asset Store EULA | Evet | Player |
 
 ## Yeni paket eklerken
 
