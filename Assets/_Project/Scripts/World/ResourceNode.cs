@@ -39,6 +39,9 @@ namespace IslandSurvival.World
         public override void OnNetworkDespawn()
         {
             _hitsRemaining.OnValueChanged -= HandleHitsChanged;
+
+            // Also runs for players who join after the rock was broken.
+            gameObject.SetActive(false);
         }
 
         /// <summary>Called on a client. The server decides if the hit counts.</summary>
@@ -61,7 +64,8 @@ namespace IslandSurvival.World
             if (_hitsRemaining.Value > 0) return;
 
             inventory.ServerAdd(_resourceType, _amount);
-            NetworkObject.Despawn();
+            // Scene objects must stay in memory so late joiners are told to hide them.
+            NetworkObject.Despawn(!NetworkObject.InScenePlaced);
         }
 
         private bool ServerIsCloseEnough(Vector3 playerPosition)
