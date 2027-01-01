@@ -221,6 +221,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8391741013771059204, guid: 34944ad8fb77bd142b3023428b842fef, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7056120674536805147}
+    - targetCorrespondingSourceObject: {fileID: 8391741013771059204, guid: 34944ad8fb77bd142b3023428b842fef, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8726137733255530329}
   m_SourcePrefab: {fileID: 100100000, guid: 34944ad8fb77bd142b3023428b842fef, type: 3}
 --- !u!1 &932649225592151504 stripped
 GameObject:
@@ -413,6 +416,41 @@ MonoBehaviour:
   SwitchTransformSpaceWhenParented: 0
   Interpolate: 1
   SlerpPosition: 0
+--- !u!114 &8726137733255530329
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 932649225592151504}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57ed41426b8b8489f871213b2e4f7753, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: IslandSurvival.Runtime::IslandSurvival.Player.PlayerHarvester
+  ShowTopMostFoldoutHeaderGroup: 1
+  _hitAction:
+    m_Name: Hit
+    m_Type: 1
+    m_ExpectedControlType: 
+    m_Id: fbc25414-197d-46ee-bc1d-8212963966a1
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings:
+    - m_Name: 
+      m_Id: 53d0f438-6b4c-4c3a-a0f8-e880544fd5d5
+      m_Path: <Keyboard>/f
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Hit
+      m_Flags: 0
+    m_Flags: 0
+    m_Priority: 0
+  _hitInterval: 0.6
+  _reach: 1
+  _radius: 1.25
+  _hitHeight: 1
 --- !u!4 &4531664740233836889 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5073209772239283341, guid: 34944ad8fb77bd142b3023428b842fef, type: 3}
