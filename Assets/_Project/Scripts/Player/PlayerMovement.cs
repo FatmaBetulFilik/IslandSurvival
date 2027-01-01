@@ -14,6 +14,7 @@ namespace IslandSurvival.Player
         [Header("Input")]
         [SerializeField] private InputActionReference _moveAction;
         [SerializeField] private InputActionReference _lookAction;
+        [SerializeField] private InputActionReference _sprintAction;
         [SerializeField] private InputAction _holdToLook =
             new("HoldToLook", InputActionType.Button, "<Mouse>/rightButton");
 
@@ -46,6 +47,7 @@ namespace IslandSurvival.Player
             _pitch = _cameraTransform.localEulerAngles.x;
             _moveAction.action.Enable();
             _lookAction.action.Enable();
+            _sprintAction.action.Enable();
             _holdToLook.Enable();
             MoveToSpawnPoint();
         }
@@ -62,7 +64,8 @@ namespace IslandSurvival.Player
             UpdateLook();
 
             Vector2 input = _moveAction.action.ReadValue<Vector2>();
-            _motor.Move(transform.right * input.x + transform.forward * input.y);
+            Vector3 direction = transform.right * input.x + transform.forward * input.y;
+            _motor.Move(direction, _sprintAction.action.IsPressed());
         }
 
         private void UpdateLook()
