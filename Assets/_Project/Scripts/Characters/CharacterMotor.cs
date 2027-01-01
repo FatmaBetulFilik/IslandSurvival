@@ -12,7 +12,8 @@ namespace IslandSurvival.Characters
         // Small downward speed that keeps the character stuck to slopes.
         private const float GroundedVerticalSpeed = -2f;
 
-        [SerializeField] private float _moveSpeed = 5f;
+        [SerializeField] private float _walkSpeed = 2.5f;
+        [SerializeField] private float _runSpeed = 5f;
         [SerializeField] private float _gravity = -20f;
 
         private CharacterController _controller;
@@ -24,7 +25,7 @@ namespace IslandSurvival.Characters
         }
 
         /// <summary>Call once per frame, even with zero input, so gravity applies.</summary>
-        public void Move(Vector3 worldDirection)
+        public void Move(Vector3 worldDirection, bool isRunning = false)
         {
             if (_controller.isGrounded && _verticalSpeed < 0f)
             {
@@ -33,7 +34,8 @@ namespace IslandSurvival.Characters
 
             _verticalSpeed += _gravity * Time.deltaTime;
 
-            Vector3 velocity = Vector3.ClampMagnitude(worldDirection, 1f) * _moveSpeed;
+            float speed = isRunning ? _runSpeed : _walkSpeed;
+            Vector3 velocity = Vector3.ClampMagnitude(worldDirection, 1f) * speed;
             velocity.y = _verticalSpeed;
             _controller.Move(velocity * Time.deltaTime);
         }

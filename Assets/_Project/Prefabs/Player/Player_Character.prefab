@@ -145,6 +145,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1509633144798270315, guid: 34944ad8fb77bd142b3023428b842fef, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 8a83adf3c7ff9cb46b4fd8215fbec269, type: 2}
     - target: {fileID: 5073209772239283341, guid: 34944ad8fb77bd142b3023428b842fef, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -224,6 +228,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8391741013771059204, guid: 34944ad8fb77bd142b3023428b842fef, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8726137733255530329}
+    - targetCorrespondingSourceObject: {fileID: 8391741013771059204, guid: 34944ad8fb77bd142b3023428b842fef, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1101099216648919504}
   m_SourcePrefab: {fileID: 100100000, guid: 34944ad8fb77bd142b3023428b842fef, type: 3}
 --- !u!1 &932649225592151504 stripped
 GameObject:
@@ -308,6 +315,7 @@ MonoBehaviour:
   ShowTopMostFoldoutHeaderGroup: 1
   _moveAction: {fileID: -1680190386980627800, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   _lookAction: {fileID: -5630151704836100654, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  _sprintAction: {fileID: -7471211009204490832, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   _holdToLook:
     m_Name: HoldToLook
     m_Type: 1
@@ -368,7 +376,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2393fa8393e93498291f53650e0d80f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: IslandSurvival.Runtime::IslandSurvival.Characters.CharacterMotor
-  _moveSpeed: 5
+  _walkSpeed: 2.5
+  _runSpeed: 5
   _gravity: -20
 --- !u!114 &7056120674536805147
 MonoBehaviour:
@@ -451,8 +460,27 @@ MonoBehaviour:
   _reach: 1
   _radius: 1.25
   _hitHeight: 1
+--- !u!114 &1101099216648919504
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 932649225592151504}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c96a14977b1cda449ea1ca605be202e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: IslandSurvival.Runtime::IslandSurvival.Player.PlayerAnimation
+  _animator: {fileID: 7815811482591645375}
+  _dampTime: 0.1
 --- !u!4 &4531664740233836889 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5073209772239283341, guid: 34944ad8fb77bd142b3023428b842fef, type: 3}
+  m_PrefabInstance: {fileID: 8684097295606619604}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &7815811482591645375 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 1509633144798270315, guid: 34944ad8fb77bd142b3023428b842fef, type: 3}
   m_PrefabInstance: {fileID: 8684097295606619604}
   m_PrefabAsset: {fileID: 0}
