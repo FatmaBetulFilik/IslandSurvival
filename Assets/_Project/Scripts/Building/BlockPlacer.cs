@@ -126,16 +126,7 @@ namespace IslandSurvival.Building
         }
 
         public override void OnNetworkDespawn()
-        {   
-            if (IsOwner)
-            {
-                var spawnPoint = GameObject.Find("SpawnPoint");
-                if (spawnPoint != null)
-                {
-                    transform.position = spawnPoint.transform.position;
-                }
-            }
-
+        {
             if (_currentGhost != null) Destroy(_currentGhost);
         }
     }
